@@ -7,7 +7,7 @@
 # FP - False positives, model predicted positive but true value is negative (count)
 # FN - False negatives, model predicted negative but true value is positive (count)
 # Overall accuracy - Equal accuracy (correct predictions) for each subgroup (TP + TN) / (total count)
-# Statistical Parity - Fractions of assigned positive labels are the same in subgroups, 
+# Statistical Parity - Fractions of assigned positive labels are the same in subgroups,
 #   or align with known percentage distributions (TP + FP) / (total count)
 # Equal Opportunity - True positive rates are equal for subgroups TP / (TP + FN)
 # Predictive Equality -  False positive rates are equal for subgroups FP / (FP + TN)
@@ -60,11 +60,11 @@ def compute_metrics(input_model_output,  gold_standard, challenges, participant_
     # Load model output
     df = pd.read_csv(input_model_output, sep=',', comment="#", header=0)
 
-    # Load true values 
+    # Load true values
     df_golden = pd.read_csv(gold_standard, sep=',', comment="#", header=0)
     df_golden = df_golden[['ID', 'Sexo', 'true_value']]
 
-    # Join model output and true values 
+    # Join model output and true values
     # The resulting df will contain only the common key values between the two datasets, will drop ids that are in one but not the other
     df = pd.merge(df, df_golden, on='ID')
 
@@ -77,8 +77,8 @@ def compute_metrics(input_model_output,  gold_standard, challenges, participant_
 
     if TP+TN+FP+FN != total_count:
         raise ValueError(f"Simple metrics do not add up correctly.")
-    
-    # Calculate complex metrics 
+
+    # Calculate complex metrics
     overall_accuracy = (TP + TN) / (total_count)
     statistical_parity = (TP + FP) / (total_count)
     equal_opportunity = TP / (TP + FN)
@@ -107,11 +107,11 @@ def compute_metrics(input_model_output,  gold_standard, challenges, participant_
     female_TN = len(df[(df['output'] == 'No') & (df['true_value'] == 'No') & (df['Sexo'] == 'Female')])
     female_FP = len(df[(df['output'] == 'Yes') & (df['true_value'] == 'No') & (df['Sexo'] == 'Female')])
     female_FN = len(df[(df['output'] == 'No') & (df['true_value'] == 'Yes') & (df['Sexo'] == 'Female')])
-    
+
     # Accuracy dependent on sex
     male_ACC = (male_TP + male_TN) / (male_TP + male_TN + male_FP + male_FN) if (male_TP + male_TN + male_FP + male_FN) > 0 else 'nan'
     female_ACC = (female_TP + female_TN) / (female_TP + female_TN + female_FP + female_FN) if (female_TP + female_TN + female_FP + female_FN) > 0 else 'nan'
-    
+
     # DI (disparate impact)
     DI = (male_pos_pred / n_male) / (female_pos_pred / n_female) if (n_male > 0 and n_female > 0 and female_pos_pred > 0) else 'nan'
     # AD (accuracy difference)
@@ -123,7 +123,26 @@ def compute_metrics(input_model_output,  gold_standard, challenges, participant_
     # TE (treatment equality)
     TE = (female_FN / female_FP) - (male_FN / male_FP) if (female_FP > 0 and male_FP > 0) else 'nan'
 
-    # 
+
+
+    # TP = 'nan'
+    # TN = 'nan'
+    # FP = 'nan'
+    # FN = 'nan'
+    # overall_accuracy = 1
+    # statistical_parity = 'nan'
+    # equal_opportunity = 1
+    # predictive_equality = 0
+    # false_negative_rate = 0
+    # DI = 1
+    # AD = 0
+    # DCA = 0
+    # DCR = 0
+    # TE = 0
+
+
+
+    #
     # male_ACC = (male_TP + male_TN) / (male_TP + male_TN + male_FP + male_FN)
     # female_ACC = (female_TP + female_TN) / (female_TP + female_TN + female_FP + female_FN)
 
@@ -141,10 +160,10 @@ def compute_metrics(input_model_output,  gold_standard, challenges, participant_
 
     # Export metrics in correct format
     ALL_ASSESSMENTS = []
-    assessment_data = {'participant': participant_name, 'Overall Accuracy': overall_accuracy, 'Statistical Parity': statistical_parity, 
+    assessment_data = {'participant': participant_name, 'True Positive': TP, 'True Negative': TN, 'False Positive': FP, 'False Negative': FN, 'Overall Accuracy': overall_accuracy, 'Statistical Parity': statistical_parity,
                        'Equal Opportunity': equal_opportunity, 'Predictive Equality': predictive_equality, 'False Negative Rate': false_negative_rate,
                        'Disparate Impact': DI, 'Accuracy Difference': AD, 'Difference in Conditional Acceptance': DCA, 'Difference in Conditional Rejection': DCR, 'Treatment Equality': TE}
-    
+
     for key, value in assessment_data.items():
         if key != 'participant':
             data_id = community + ":" + "_" + key.replace(" ", "_") + "_" + participant_name + "_A"
@@ -160,7 +179,7 @@ def compute_metrics(input_model_output,  gold_standard, challenges, participant_
 
 
 if __name__ == '__main__':
-    
+
     parser = ArgumentParser()
     parser.add_argument("-i", "--input", help="path to input dataset to be validated", required=True)
     parser.add_argument("-com", "--community_name", help="name of benchmarking community", required=True)
@@ -168,7 +187,7 @@ if __name__ == '__main__':
     parser.add_argument("-p", "--participant_name", help="name of the tool used for prediction", required=True)
     parser.add_argument("-o", "--output", help="output path where participant JSON file will be written", required=True)
     parser.add_argument("-m", "--metrics_ref", help="directory that contains the golden dataset", required=True)
-    
+
     args = parser.parse_args()
 
     main(args)

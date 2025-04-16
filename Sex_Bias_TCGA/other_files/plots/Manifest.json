@@ -2,7 +2,7 @@
     {
         "id": "model_output",
         "participants": [
-            "Pan-Cancer"
+            "XGBoost.model"
         ]
     }
 ]

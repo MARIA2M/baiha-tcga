@@ -8,9 +8,9 @@
             "inline_data": {
                 "challenge_participants": [
                     {
-                        "metric_x": 0.9230769230769231,
+                        "metric_x": 0.8974358974358975,
                         "metric_y": 0.05,
-                        "participant_id": "Pan-Cancer"
+                        "participant_id": "XGBoost.model"
                     }
                 ],
                 "visualization": {
@@ -32,9 +32,9 @@
             "inline_data": {
                 "challenge_participants": [
                     {
-                        "metric_x": -0.1611111111111112,
-                        "metric_y": 0.1435406698564593,
-                        "participant_id": "Pan-Cancer"
+                        "metric_x": -0.11111111111111116,
+                        "metric_y": 0.09090909090909094,
+                        "participant_id": "XGBoost.model"
                     }
                 ],
                 "visualization": {
@@ -42,6 +42,111 @@
                     "type": "2D-plot",
                     "x_axis": "Difference in Conditional Acceptance",
                     "y_axis": "Difference in Conditional Rejection"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "BAIHA:BAIHA-sex-bias-training-datasets:model_output:Aggregation:True Positive",
+        "challenge_ids": [
+            "model_output"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 35.0,
+                        "participant_id": "XGBoost.model"
+                    }
+                ],
+                "visualization": {
+                    "metric": "True Positive",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "BAIHA:BAIHA-sex-bias-training-datasets:model_output:Aggregation:False Positive",
+        "challenge_ids": [
+            "model_output"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 2.0,
+                        "participant_id": "XGBoost.model"
+                    }
+                ],
+                "visualization": {
+                    "metric": "False Positive",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "BAIHA:BAIHA-sex-bias-training-datasets:model_output:Aggregation:True Negative",
+        "challenge_ids": [
+            "model_output"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 38.0,
+                        "participant_id": "XGBoost.model"
+                    }
+                ],
+                "visualization": {
+                    "metric": "True Negative",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "BAIHA:BAIHA-sex-bias-training-datasets:model_output:Aggregation:False Negative",
+        "challenge_ids": [
+            "model_output"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 4.0,
+                        "participant_id": "XGBoost.model"
+                    }
+                ],
+                "visualization": {
+                    "metric": "False Negative",
+                    "type": "bar-plot"
+                }
+            }
+        },
+        "type": "aggregation"
+    },
+    {
+        "_id": "BAIHA:BAIHA-sex-bias-training-datasets:model_output:Aggregation:False Negative Rate",
+        "challenge_ids": [
+            "model_output"
+        ],
+        "datalink": {
+            "inline_data": {
+                "challenge_participants": [
+                    {
+                        "metric_value": 0.10256410256410256,
+                        "participant_id": "XGBoost.model"
+                    }
+                ],
+                "visualization": {
+                    "metric": "False Negative Rate",
+                    "type": "bar-plot"
                 }
             }
         },
@@ -56,13 +161,12 @@
             "inline_data": {
                 "challenge_participants": [
                     {
-                        "metric_value": 0.9367088607594937,
-                        "participant_id": "Pan-Cancer"
+                        "participant_id": "XGBoost.model"
                     }
                 ],
                 "visualization": {
                     "metric": "Overall Accuracy",
-                    "type": "bar-plot"
+                    "type": "spider"
                 }
             }
         },
@@ -77,8 +181,8 @@
             "inline_data": {
                 "challenge_participants": [
                     {
-                        "metric_value": 0.4810126582278481,
-                        "participant_id": "Pan-Cancer"
+                        "metric_value": 0.46835443037974683,
+                        "participant_id": "XGBoost.model"
                     }
                 ],
                 "visualization": {
@@ -98,13 +202,12 @@
             "inline_data": {
                 "challenge_participants": [
                     {
-                        "metric_value": 0.9230769230769231,
-                        "participant_id": "Pan-Cancer"
+                        "participant_id": "XGBoost.model"
                     }
                 ],
                 "visualization": {
                     "metric": "Equal Opportunity",
-                    "type": "bar-plot"
+                    "type": "spider"
                 }
             }
         },
@@ -119,13 +222,12 @@
             "inline_data": {
                 "challenge_participants": [
                     {
-                        "metric_value": 0.05,
-                        "participant_id": "Pan-Cancer"
+                        "participant_id": "XGBoost.model"
                     }
                 ],
                 "visualization": {
                     "metric": "Predictive Equality",
-                    "type": "bar-plot"
+                    "type": "spider"
                 }
             }
         },
@@ -140,13 +242,12 @@
             "inline_data": {
                 "challenge_participants": [
                     {
-                        "metric_value": 0.07692307692307693,
-                        "participant_id": "Pan-Cancer"
+                        "participant_id": "XGBoost.model"
                     }
                 ],
                 "visualization": {
                     "metric": "False Negative Rate",
-                    "type": "bar-plot"
+                    "type": "spider"
                 }
             }
         },
@@ -161,13 +262,12 @@
             "inline_data": {
                 "challenge_participants": [
                     {
-                        "metric_value": 1.1396011396011394,
-                        "participant_id": "Pan-Cancer"
+                        "participant_id": "XGBoost.model"
                     }
                 ],
                 "visualization": {
                     "metric": "Disparate Impact",
-                    "type": "bar-plot"
+                    "type": "spider"
                 }
             }
         },
@@ -182,13 +282,12 @@
             "inline_data": {
                 "challenge_participants": [
                     {
-                        "metric_value": -0.026923076923076827,
-                        "participant_id": "Pan-Cancer"
+                        "participant_id": "XGBoost.model"
                     }
                 ],
                 "visualization": {
                     "metric": "Accuracy Difference",
-                    "type": "bar-plot"
+                    "type": "spider"
                 }
             }
         },
@@ -203,13 +302,12 @@
             "inline_data": {
                 "challenge_participants": [
                     {
-                        "metric_value": -0.1611111111111112,
-                        "participant_id": "Pan-Cancer"
+                        "participant_id": "XGBoost.model"
                     }
                 ],
                 "visualization": {
                     "metric": "Difference in Conditional Acceptance",
-                    "type": "bar-plot"
+                    "type": "spider"
                 }
             }
         },
@@ -224,13 +322,12 @@
             "inline_data": {
                 "challenge_participants": [
                     {
-                        "metric_value": 0.1435406698564593,
-                        "participant_id": "Pan-Cancer"
+                        "participant_id": "XGBoost.model"
                     }
                 ],
                 "visualization": {
                     "metric": "Difference in Conditional Rejection",
-                    "type": "bar-plot"
+                    "type": "spider"
                 }
             }
         },
@@ -245,13 +342,12 @@
             "inline_data": {
                 "challenge_participants": [
                     {
-                        "metric_value": NaN,
-                        "participant_id": "Pan-Cancer"
+                        "participant_id": "XGBoost.model"
                     }
                 ],
                 "visualization": {
                     "metric": "Treatment Equality",
-                    "type": "bar-plot"
+                    "type": "spider"
                 }
             }
         },

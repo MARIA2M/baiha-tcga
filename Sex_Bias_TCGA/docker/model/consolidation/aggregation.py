@@ -21,6 +21,7 @@ class Visualisations(Enum):
     """
     BARPLOT = "bar-plot"
     TWODPLOT = "2D-plot"
+    SPIDER = "spider"  # M Morales
 
 def parse_arguments():
     '''
@@ -331,6 +332,23 @@ def load_aggregation_template(aggregation_template, community_id, EVENT, challen
                 win_item["challenge_ids"] = [challenge_id]
                 win_item["datalink"]["inline_data"]["visualization"]["metric"] = y_win
                 aggregation.append(win_item)
+
+        # spider M Morales
+        elif viz["type"] == Visualisations.SPIDER.value:
+            y = viz["metric"]
+
+            # one plot (=aggregation object) per window size
+            for y_win in [m for m in metrics_ids if y in m]:
+                # new aggregation object
+                win_item = deepcopy(item)
+                
+                win_metrics = f"{y_win}" 
+                win_item["_id"] = base_id + win_metrics
+                win_item["challenge_ids"] = [challenge_id]
+                win_item["datalink"]["inline_data"]["visualization"]["metric"] = y_win
+                aggregation.append(win_item)
+
+        # spider M Morales
 
         # someting wrong
         else:

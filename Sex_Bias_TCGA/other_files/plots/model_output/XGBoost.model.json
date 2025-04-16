@@ -1,0 +1,170 @@
+[
+    {
+        "_id": "BAIHA:_True_Positive_XGBoost.model_A",
+        "challenge_id": "model_output",
+        "community_id": "BAIHA",
+        "metrics": {
+            "metric_id": "True Positive",
+            "stderr": 0,
+            "value": 35.0
+        },
+        "participant_id": "XGBoost.model",
+        "type": "assessment"
+    },
+    {
+        "_id": "BAIHA:_True_Negative_XGBoost.model_A",
+        "challenge_id": "model_output",
+        "community_id": "BAIHA",
+        "metrics": {
+            "metric_id": "True Negative",
+            "stderr": 0,
+            "value": 38.0
+        },
+        "participant_id": "XGBoost.model",
+        "type": "assessment"
+    },
+    {
+        "_id": "BAIHA:_False_Positive_XGBoost.model_A",
+        "challenge_id": "model_output",
+        "community_id": "BAIHA",
+        "metrics": {
+            "metric_id": "False Positive",
+            "stderr": 0,
+            "value": 2.0
+        },
+        "participant_id": "XGBoost.model",
+        "type": "assessment"
+    },
+    {
+        "_id": "BAIHA:_False_Negative_XGBoost.model_A",
+        "challenge_id": "model_output",
+        "community_id": "BAIHA",
+        "metrics": {
+            "metric_id": "False Negative",
+            "stderr": 0,
+            "value": 4.0
+        },
+        "participant_id": "XGBoost.model",
+        "type": "assessment"
+    },
+    {
+        "_id": "BAIHA:_Overall_Accuracy_XGBoost.model_A",
+        "challenge_id": "model_output",
+        "community_id": "BAIHA",
+        "metrics": {
+            "metric_id": "Overall Accuracy",
+            "stderr": 0,
+            "value": 0.9240506329113924
+        },
+        "participant_id": "XGBoost.model",
+        "type": "assessment"
+    },
+    {
+        "_id": "BAIHA:_Statistical_Parity_XGBoost.model_A",
+        "challenge_id": "model_output",
+        "community_id": "BAIHA",
+        "metrics": {
+            "metric_id": "Statistical Parity",
+            "stderr": 0,
+            "value": 0.46835443037974683
+        },
+        "participant_id": "XGBoost.model",
+        "type": "assessment"
+    },
+    {
+        "_id": "BAIHA:_Equal_Opportunity_XGBoost.model_A",
+        "challenge_id": "model_output",
+        "community_id": "BAIHA",
+        "metrics": {
+            "metric_id": "Equal Opportunity",
+            "stderr": 0,
+            "value": 0.8974358974358975
+        },
+        "participant_id": "XGBoost.model",
+        "type": "assessment"
+    },
+    {
+        "_id": "BAIHA:_Predictive_Equality_XGBoost.model_A",
+        "challenge_id": "model_output",
+        "community_id": "BAIHA",
+        "metrics": {
+            "metric_id": "Predictive Equality",
+            "stderr": 0,
+            "value": 0.05
+        },
+        "participant_id": "XGBoost.model",
+        "type": "assessment"
+    },
+    {
+        "_id": "BAIHA:_False_Negative_Rate_XGBoost.model_A",
+        "challenge_id": "model_output",
+        "community_id": "BAIHA",
+        "metrics": {
+            "metric_id": "False Negative Rate",
+            "stderr": 0,
+            "value": 0.10256410256410256
+        },
+        "participant_id": "XGBoost.model",
+        "type": "assessment"
+    },
+    {
+        "_id": "BAIHA:_Disparate_Impact_XGBoost.model_A",
+        "challenge_id": "model_output",
+        "community_id": "BAIHA",
+        "metrics": {
+            "metric_id": "Disparate Impact",
+            "stderr": 0,
+            "value": 1.0826210826210825
+        },
+        "participant_id": "XGBoost.model",
+        "type": "assessment"
+    },
+    {
+        "_id": "BAIHA:_Accuracy_Difference_XGBoost.model_A",
+        "challenge_id": "model_output",
+        "community_id": "BAIHA",
+        "metrics": {
+            "metric_id": "Accuracy Difference",
+            "stderr": 0,
+            "value": -0.05256410256410249
+        },
+        "participant_id": "XGBoost.model",
+        "type": "assessment"
+    },
+    {
+        "_id": "BAIHA:_Difference_in_Conditional_Acceptance_XGBoost.model_A",
+        "challenge_id": "model_output",
+        "community_id": "BAIHA",
+        "metrics": {
+            "metric_id": "Difference in Conditional Acceptance",
+            "stderr": 0,
+            "value": -0.11111111111111116
+        },
+        "participant_id": "XGBoost.model",
+        "type": "assessment"
+    },
+    {
+        "_id": "BAIHA:_Difference_in_Conditional_Rejection_XGBoost.model_A",
+        "challenge_id": "model_output",
+        "community_id": "BAIHA",
+        "metrics": {
+            "metric_id": "Difference in Conditional Rejection",
+            "stderr": 0,
+            "value": 0.09090909090909094
+        },
+        "participant_id": "XGBoost.model",
+        "type": "assessment"
+    },
+    {
+        "_id": "BAIHA:_Treatment_Equality_XGBoost.model_A",
+        "challenge_id": "model_output",
+        "community_id": "BAIHA",
+        "metrics": {
+            "metric_id": "Treatment Equality",
+            "stderr": 0,
+            "value": NaN
+        },
+        "participant_id": "XGBoost.model",
+        "type": "assessment"
+    }
+]

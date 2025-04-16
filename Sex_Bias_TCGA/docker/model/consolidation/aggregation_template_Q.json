@@ -39,6 +39,62 @@
         "challenge_participants": [],
         "visualization": {
           "type": "bar-plot",
+          "metric": "True Positive"
+        }
+      }
+    },
+    "type": "aggregation"
+  },
+  {
+    "_id": "ID",
+    "challenge_ids": [],
+    "datalink": {
+      "inline_data": {
+        "challenge_participants": [],
+        "visualization": {
+          "type": "bar-plot",
+          "metric": "False Positive"
+        }
+      }
+    },
+    "type": "aggregation"
+  },
+  {
+    "_id": "ID",
+    "challenge_ids": [],
+    "datalink": {
+      "inline_data": {
+        "challenge_participants": [],
+        "visualization": {
+          "type": "bar-plot",
+          "metric": "True Negative"
+        }
+      }
+    },
+    "type": "aggregation"
+  },
+  {
+    "_id": "ID",
+    "challenge_ids": [],
+    "datalink": {
+      "inline_data": {
+        "challenge_participants": [],
+        "visualization": {
+          "type": "bar-plot",
+          "metric": "False Negative"
+        }
+      }
+    },
+    "type": "aggregation"
+  },
+  {
+    "_id": "ID",
+    "challenge_ids": [],
+    "datalink": {
+      "inline_data": {
+        "challenge_participants": [],
+        "visualization": {
+          "type": "spider",
           "metric": "Overall Accuracy"
         }
       }
@@ -66,7 +122,7 @@
       "inline_data": {
         "challenge_participants": [],
         "visualization": {
-          "type": "bar-plot",
+          "type": "spider",
           "metric": "Equal Opportunity"
         }
       }
@@ -80,7 +136,7 @@
       "inline_data": {
         "challenge_participants": [],
         "visualization": {
-          "type": "bar-plot",
+          "type": "spider",
           "metric": "Predictive Equality"
         }
       }
@@ -94,7 +150,7 @@
       "inline_data": {
         "challenge_participants": [],
         "visualization": {
-          "type": "bar-plot",
+          "type": "spider",
           "metric": "False Negative Rate"
         }
       }
@@ -108,7 +164,7 @@
       "inline_data": {
         "challenge_participants": [],
         "visualization": {
-          "type": "bar-plot",
+          "type": "spider",
           "metric": "Disparate Impact"
         }
       }
@@ -122,7 +178,7 @@
       "inline_data": {
         "challenge_participants": [],
         "visualization": {
-          "type": "bar-plot",
+          "type": "spider",
           "metric": "Accuracy Difference"
         }
       }
@@ -136,7 +192,7 @@
       "inline_data": {
         "challenge_participants": [],
         "visualization": {
-          "type": "bar-plot",
+          "type": "spider",
           "metric": "Difference in Conditional Acceptance"
         }
       }
@@ -150,7 +206,7 @@
       "inline_data": {
         "challenge_participants": [],
         "visualization": {
-          "type": "bar-plot",
+          "type": "spider",
           "metric": "Difference in Conditional Rejection"
         }
       }
@@ -164,7 +220,7 @@
       "inline_data": {
         "challenge_participants": [],
         "visualization": {
-          "type": "bar-plot",
+          "type": "spider",
           "metric": "Treatment Equality"
         }
       }
