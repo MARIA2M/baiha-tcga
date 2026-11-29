@@ -1,0 +1,24 @@
+name: tcga_ml_env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - numpy=2.0.2
+  - pandas=2.2.3
+  - polars=1.9.0
+  - seaborn=0.13.2
+  - matplotlib=3.9.2
+  - scipy=1.13.1
+  - scikit-learn=1.5.2
+  - xgboost=2.1.1
+  - scikit-optimize=0.10.2
+  - category_encoders=2.6.4
+  - joblib=1.4.2
+  - statsmodels=0.14.4
+  - tqdm=4.66.5
+  - pyarrow=17.0.0
+  - python-magic==0.4.27
+  - pip:
+    - python-magic==0.4.27
+prefix: /home/bscuser/miniconda3/envs/tcga_ml_env
